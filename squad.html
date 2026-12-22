@@ -89,7 +89,9 @@
         <!--This is to create the flexbox.-->
     
         <div class="array-of-images">
-            <div class="headshots">
+            <!-- Arrow buttons and click-and-drag scrolling (scripts/squad-scroll.js) -->
+            <button type="button" class="squad-arrow squad-prev" aria-label="Scroll team left">&#10094;</button>
+            <div class="headshots" id="squadScroller" tabindex="0" aria-label="CyberBite team members">
                 <figure>
                     <img src="images3/cyberpro1.jpeg" alt="Photo of Dr. Bryan Wisk Founder."> 
                     <figcaption>Dr. Bryan<br>Wisk<br>Founder</figcaption>
@@ -129,13 +131,17 @@
                 </figure>
     
             </div>
+            <button type="button" class="squad-arrow squad-next" aria-label="Scroll team right">&#10095;</button>
         </div>
+        <p class="squad-hint">Drag or use the arrows to meet the whole team</p>
 
         </section>
 
     <!--Footer section-->
 
     <footer>Copyright &copy; 2024 <span class=bigitalics>CyberBite Consulting</span><br><a href="mailto:rr.stephenson@outlook.com">Send email</a></footer> 
+
+    <script src="scripts/squad-scroll.js"></script>
 
 </body>
 </html>
