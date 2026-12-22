@@ -14,7 +14,7 @@ nav {
 }
 
 nav a {
-  color: white; 
+  color: rgba(255,112,115,1.00); /* same reddish color as visited links */
   text-decoration: none; 
  
 }
