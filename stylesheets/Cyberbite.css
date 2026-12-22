@@ -292,6 +292,69 @@ header {
     white-space: nowrap;
   }
   
+  /* Team row: arrows on each side, click-and-drag in the middle */
+
+  .oursquad .array-of-images {
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .oursquad .headshots {
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    scrollbar-width: none;            /* hide the scroll bar (Firefox) */
+    user-select: none;
+  }
+
+  .oursquad .headshots::-webkit-scrollbar {
+    display: none;                    /* hide the scroll bar (Chrome, Safari, Edge) */
+  }
+
+  .oursquad .headshots.dragging {
+    cursor: grabbing;
+  }
+
+  .oursquad .headshots:focus-visible {
+    outline: 2px solid #6dffa7;
+    outline-offset: 4px;
+  }
+
+  .squad-arrow {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    border: 2px solid #6dffa7;
+    border-radius: 50%;
+    background-color: #010316;
+    color: #6dffa7;
+    font-size: 20px;
+    font-family: 'Roboto Mono', monospace;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .squad-arrow:hover:not(:disabled) {
+    background-color: #6dffa7;
+    color: #010316;
+  }
+
+  .squad-arrow:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+
+  .squad-hint {
+    text-align: center;
+    font-size: 13px;
+    font-weight: normal;
+    color: #6dffa7;
+    margin-top: 10px;
+  }
+
   .headshots figure{
     display: inline-block;
     margin-right: 20px;
